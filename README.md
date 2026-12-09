@@ -13,7 +13,7 @@
 </div>
 
 <div align="center">
-  <img src="https://media.discordapp.net/attachments/1328152122600062976/1427404501639237864/fundo.gif?ex=6b19c509&is=6b187389&hm=f6bbaefc15c77ba9bc9f7b497970bd65fc852b6999f3712dd74423d0c19ba60d&width=1280&height=720" />
+  <img src="" />
 
 
 ---
