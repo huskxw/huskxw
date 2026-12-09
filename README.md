@@ -12,9 +12,6 @@
 <img src="https://komarev.com/ghpvc/?username=husk&label=PROFILE+VIEWS&color=000000&style=for-the-badge" alt="Profile Views" />
 </div>
 
-<div align="center">
-  <img src="" />
-
 
 ---
 
