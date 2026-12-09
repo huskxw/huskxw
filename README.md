@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://cdn.discordapp.com/emojis/1541211323936018493.webp?size=48&name=discordggaq%7E2&lossless=true" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Husk;Fullstack+Dev;Automation+Expert" alt="Typing SVG" />
 
   ### Hey there, curious visitor <img src="https://camo.githubusercontent.com/0fb6e82c458b46da4e6de1a2c736144d5e826204c0db8ec189a427b85c324ff6/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f656d6f6a69732f313138343539393030373632393135323333362e6769663f73697a653d3830267175616c6974793d6c6f73736c657373" width="30">
 
